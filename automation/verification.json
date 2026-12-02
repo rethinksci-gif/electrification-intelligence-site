@@ -104,6 +104,22 @@
     ]
   },
   {
+    "id": "EI-b488798028850949",
+    "status": "QUARANTINED",
+    "source_url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng",
+    "reasons": [
+      "HTTP 404"
+    ]
+  },
+  {
+    "id": "EI-4ecaaba1a74259ac",
+    "status": "REJECTED",
+    "source_url": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-74cd5c4077a32804",
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-secretary-keeps-critical-generation-available-mid-atlantic-0",
@@ -120,7 +136,7 @@
       "bilingual numerical mismatch"
     ],
     "source_url": "https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka",
-    "checked_at": "2026-11-30T19:07:47.433779+00:00",
+    "checked_at": "2026-12-02T02:20:32.143658+00:00",
     "source_sha256": "a1d5f68963ac6456449a8de680407f1a83a66867822c7c65cfc5abc886b74546",
     "checks": {},
     "provenance": {
@@ -149,11 +165,12 @@
     "status": "QUARANTINED",
     "reasons": [
       "semantic evidence checks failed",
-      "Candidate date is 2026-11-10, but the source article is dated November 18, 2026; the candidate date does not match the source.",
-      "The claim that the order 'follows an application from PJM submitted on 2026-10-23' is supported, but the candidate's own date (2026-11-10) precedes the order's effective date (2026-11-18) and the article date (2026-11-18), creating an internal inconsistency."
+      "The candidate's date (2026-11-10) does not match the source's publication date (November 18, 2026).",
+      "The source states the renewed order is effective from November 18, 2026, through December 31, 2026; the candidate omits this effective-date/legal-status information, so the legal status and dates are not correctly conveyed.",
+      "The candidate's date field conflicts with the source date, creating an internal contradiction with the claim that the order follows an October 23, 2026 application and with the source's November 18, 2026 publication/effective date."
     ],
     "source_url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
-    "checked_at": "2026-11-30T19:07:53.077803+00:00",
+    "checked_at": "2026-12-02T02:20:36.457067+00:00",
     "source_sha256": "48f5db8ef675100c2574cf67efa7938267667b715bdd6e47ddb3eb39f3ad0270",
     "checks": {
       "support": true,
@@ -162,7 +179,7 @@
       "no_contradictions": false,
       "authority": true,
       "capacity_status": true,
-      "legal_status_effective_date": true,
+      "legal_status_effective_date": false,
       "translation_meaning": true
     },
     "provenance": {
@@ -175,10 +192,10 @@
     "status": "QUARANTINED",
     "reasons": [
       "semantic evidence checks failed",
-      "The candidate date is 2026-11-10, but the source article is dated November 17, 2026, so the dates do not match."
+      "The candidate date is 2026-11-10, but the source article is dated November 17, 2026; the dates do not match."
     ],
     "source_url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
-    "checked_at": "2026-11-30T19:08:02.992447+00:00",
+    "checked_at": "2026-12-02T02:20:44.330674+00:00",
     "source_sha256": "ea1f93971d1ea6451e2e0f266554a183d190946156cbfc15ba0f84d40a31cc32",
     "checks": {
       "support": true,
@@ -205,26 +222,18 @@
   },
   {
     "id": "EI-ebc09e0ce28ab518",
-    "status": "REJECTED",
+    "status": "QUARANTINED",
     "source_url": "https://www.energy.gov/articles/energy-department-closes-480-million-loan-expand-american-energy-production-and-strengthen",
     "reasons": [
-      "irrelevant"
+      "bilingual numerals differ"
     ]
   },
   {
-    "id": "EI-2230a8de69658915",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-secretary-builds-progress-strengthen-puerto-ricos-energy-reliability",
+    "id": "EI-2873f420528edca3",
+    "status": "QUARANTINED",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607",
     "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-7e0c5f16fa4ed256",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid",
-    "reasons": [
-      "outside publication window"
+      "canonical document differs from fetched evidence"
     ]
   },
   {
@@ -248,7 +257,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://energy.ec.europa.eu/news/eu-backs-global-compact-cut-energy-bills-and-emissions-buildings-2026-11-20_en",
-    "checked_at": "2026-11-30T19:08:19.853093+00:00",
+    "checked_at": "2026-12-02T02:21:01.547108+00:00",
     "source_sha256": "f7b4d34042baffe886ec92e9545da698bc111a7828bbe821e3946675a5dfae15",
     "checks": {
       "support": true,
@@ -270,15 +279,13 @@
     ],
     "notes": [
       "All five claims are directly supported by verbatim excerpts in the source text.",
-      "The 25% reduction target, the 2035 deadline, the 2020 baseline, the m² unit, and the non-binding collective nature all match the source.",
-      "The 24-country endorsement and the COP31/ICBC Antalya setting match the source.",
-      "The one-third global energy consumption figure matches the source.",
-      "The source is the original publisher (European Commission, DG ENER/DG CLIMATE), dated 20 November 2026, matching the candidate date.",
-      "The compact is described as endorsed/adopted (a pledge), not as an operational or in-force legal instrument; the candidate does not overstate its status.",
-      "The recast EPBD (EU/2024/1275) is mentioned only as background and is not claimed as adopted/entered into force by the candidate, so legal_status_effective_date is inapplicable and passes.",
-      "Chinese translations convey the same meaning and qualifications as the English, including 'at least 25%', 'by 2035', 'roughly one-third', and 'not binding on any country'."
+      "The 25% by 2035 target, the 2020 baseline, the collective and non-binding nature, the 24 endorsing countries, the one-third global energy consumption figure, and the COP31/ICBC Antalya context all match the source.",
+      "The source is the original publisher (European Commission, Directorate-General for Energy / Climate Action), dated 20 November 2026, matching the candidate date.",
+      "The compact is described as endorsed/adopted; no operational capacity status is claimed, so capacity_status is inapplicable and passes.",
+      "No legal instrument with entry-into-force dates is claimed; the Energy Performance of Buildings Directive is mentioned only as context, so legal_status_effective_date is inapplicable and passes.",
+      "Chinese translations convey the same meaning and qualifications as the English claims."
     ],
-    "candidate_sha256": "e4bd65cffebc11d2108825b570cfd869969ee9b1166fcf412156e373238dde84",
+    "candidate_sha256": "5eb35b8781536f8324e70fd8370784e39010c1af534bf001bddca24b1e63e9b4",
     "provenance": {
       "authority": "official",
       "origin": "daily original-source index"
@@ -288,27 +295,11 @@
   },
   {
     "id": "EI-b3b31cf7bdd2cc4f",
-    "status": "QUARANTINED",
-    "reasons": [
-      "semantic evidence checks failed"
-    ],
+    "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-eus-winter-preparedness-importance-gas-storage-through-winter-2026-11-20_en",
-    "checked_at": "2026-11-30T19:08:27.705217+00:00",
-    "source_sha256": "d2e874bdf7f4834145e7867d441150bf4b4503789b9bfdd73206135b65ef190e",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    },
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    }
+    "reasons": [
+      "irrelevant"
+    ]
   },
   {
     "id": "EI-9414cab074262bb9",
@@ -346,14 +337,6 @@
     "id": "EI-08d34946ed67ba08",
     "status": "QUARANTINED",
     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2465",
-    "reasons": [
-      "canonical document differs from fetched evidence"
-    ]
-  },
-  {
-    "id": "EI-88828b568f9ea3a6",
-    "status": "QUARANTINED",
-    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2456",
     "reasons": [
       "canonical document differs from fetched evidence"
     ]
@@ -406,7 +389,7 @@
       "conflicting or unsupported numerical data"
     ],
     "source_url": "https://www.gov.uk/government/news/cop31-outcomes-your-questions-answered",
-    "checked_at": "2026-11-30T19:09:01.893275+00:00",
+    "checked_at": "2026-12-02T02:21:31.348046+00:00",
     "source_sha256": "903789bcfff1ac918591d279921bd87dc5b3b87c10d9afc1cec5548fc6cd167f",
     "checks": {},
     "provenance": {
@@ -444,6 +427,14 @@
     "source_url": "https://www.gov.uk/government/news/global-clean-electricity-to-cut-bills-and-boost-energy-security",
     "reasons": [
       "bilingual numerals differ"
+    ]
+  },
+  {
+    "id": "EI-43d6e77b41617fbe",
+    "status": "REJECTED",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+    "reasons": [
+      "outside publication window"
     ]
   },
   {
@@ -530,14 +521,6 @@
     "id": "EI-3993941242fcf8c5",
     "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68424",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-526cec034ccb484b",
-    "status": "REJECTED",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68404",
     "reasons": [
       "outside publication window"
     ]
