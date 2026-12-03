@@ -105,10 +105,10 @@
   },
   {
     "id": "EI-b488798028850949",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng",
     "reasons": [
-      "HTTP 404"
+      "outside publication window"
     ]
   },
   {
@@ -129,20 +129,43 @@
   },
   {
     "id": "EI-1e9d1e31ef3f573f",
-    "status": "QUARANTINED",
-    "reasons": [
-      "unsupported value/unit combination",
-      "conflicting or unsupported numerical data",
-      "bilingual numerical mismatch"
-    ],
+    "status": "VERIFIED",
+    "reasons": [],
     "source_url": "https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka",
-    "checked_at": "2026-12-02T02:20:32.143658+00:00",
+    "checked_at": "2026-12-03T07:12:34.060637+00:00",
     "source_sha256": "a1d5f68963ac6456449a8de680407f1a83a66867822c7c65cfc5abc886b74546",
-    "checks": {},
+    "checks": {
+      "support": true,
+      "dates": true,
+      "quantities_units_conditions": true,
+      "no_contradictions": true,
+      "authority": true,
+      "capacity_status": true,
+      "legal_status_effective_date": true,
+      "translation_meaning": true
+    },
+    "citations": [
+      "We recognize civil nuclear energy as essential to reliable power generation and long-term energy security, and support advancement of current and next-generation technologies, consistent with national priorities.",
+      "We encourage investment in secure nuclear fuel supplies, workforce development, industrial capacity, and regulatory coordination to enable civil nuclear deployment at scale.",
+      "We recognize the important contribution of firm, dispatchable generation, including coal, natural gas, and nuclear energy, to electricity affordability, grid reliability, and energy security, consistent with national priorities.",
+      "We encourage the development of trusted supply chains for nuclear fuel, critical minerals, grid equipment, and other essential technologies, while welcoming private-sector and civil society engagement through the P-TEC Business Forum.",
+      "We seek to strengthen long-term natural gas and liquified natural gas (LNG) partnerships, expand commercial opportunities, and improve access to diversified supplies across European markets in order to enhance energy security.",
+      "WARSAW, POLAND—U.S. Secretary of Energy Chris Wright and Polish Energy Minister Miłosz Motyka today released the Partnership for Transatlantic Energy Cooperation (P-TEC) 2026 Chair Statement at the conclusion of the seventh P-TEC Ministerial and Business Forum in Warsaw, Poland."
+    ],
+    "notes": [
+      "All five claims are direct paraphrases of bullet points in the P-TEC 2026 Chair Statement quoted in the source text.",
+      "Chinese translations convey the same meaning and qualifications as the English claims.",
+      "Source is the original publisher (U.S. Department of Energy, energy.gov), dated 2026-11-19, matching the candidate date.",
+      "No capacity status (announced/planned/operational) or legal status/effective date claims are present; those checks are inapplicable and pass.",
+      "No quantitative values or units are asserted, so quantities_units_conditions passes."
+    ],
+    "candidate_sha256": "e9112981a47461a010c432947d7bad3d730ea244a2420648fcbfdfbf7a91e777",
     "provenance": {
       "authority": "official",
       "origin": "daily original-source index"
-    }
+    },
+    "window": "2026-11-23",
+    "eligible_for_window": true
   },
   {
     "id": "EI-be61252dfc86403b",
@@ -165,12 +188,11 @@
     "status": "QUARANTINED",
     "reasons": [
       "semantic evidence checks failed",
-      "The candidate's date (2026-11-10) does not match the source's publication date (November 18, 2026).",
-      "The source states the renewed order is effective from November 18, 2026, through December 31, 2026; the candidate omits this effective-date/legal-status information, so the legal status and dates are not correctly conveyed.",
-      "The candidate's date field conflicts with the source date, creating an internal contradiction with the claim that the order follows an October 23, 2026 application and with the source's November 18, 2026 publication/effective date."
+      "The candidate's date (2026-11-10) does not match the source's publication date (November 18, 2026) shown in the source text and publisher_dates.",
+      "The claim that the order 'follows an application from PJM submitted on 2026-10-23' is supported by the source text, but the candidate's own date field (2026-11-10) precedes the order's effective date (2026-11-18) and conflicts with the source's stated publication date of November 18, 2026, creating an internal date inconsistency."
     ],
     "source_url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
-    "checked_at": "2026-12-02T02:20:36.457067+00:00",
+    "checked_at": "2026-12-03T07:12:38.804692+00:00",
     "source_sha256": "48f5db8ef675100c2574cf67efa7938267667b715bdd6e47ddb3eb39f3ad0270",
     "checks": {
       "support": true,
@@ -179,7 +201,7 @@
       "no_contradictions": false,
       "authority": true,
       "capacity_status": true,
-      "legal_status_effective_date": false,
+      "legal_status_effective_date": true,
       "translation_meaning": true
     },
     "provenance": {
@@ -192,10 +214,10 @@
     "status": "QUARANTINED",
     "reasons": [
       "semantic evidence checks failed",
-      "The candidate date is 2026-11-10, but the source article is dated November 17, 2026; the dates do not match."
+      "The candidate date is 2026-11-10, but the source article is dated November 17, 2026, so the date does not match."
     ],
     "source_url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
-    "checked_at": "2026-12-02T02:20:44.330674+00:00",
+    "checked_at": "2026-12-03T07:12:45.099647+00:00",
     "source_sha256": "ea1f93971d1ea6451e2e0f266554a183d190946156cbfc15ba0f84d40a31cc32",
     "checks": {
       "support": true,
@@ -222,10 +244,50 @@
   },
   {
     "id": "EI-ebc09e0ce28ab518",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-closes-480-million-loan-expand-american-energy-production-and-strengthen",
     "reasons": [
-      "bilingual numerals differ"
+      "irrelevant"
+    ]
+  },
+  {
+    "id": "EI-e25d79b7ee943972",
+    "status": "QUARANTINED",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
+    "reasons": [
+      "canonical document differs from fetched evidence"
+    ]
+  },
+  {
+    "id": "EI-db4214f3788bb8f1",
+    "status": "QUARANTINED",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
+    "reasons": [
+      "canonical document differs from fetched evidence"
+    ]
+  },
+  {
+    "id": "EI-3f431233a81c3013",
+    "status": "QUARANTINED",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2596",
+    "reasons": [
+      "canonical document differs from fetched evidence"
+    ]
+  },
+  {
+    "id": "EI-eb71c5053ff85d05",
+    "status": "REJECTED",
+    "source_url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-f0b06d895b765534",
+    "status": "QUARANTINED",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2605",
+    "reasons": [
+      "canonical document differs from fetched evidence"
     ]
   },
   {
@@ -257,7 +319,7 @@
     "status": "VERIFIED",
     "reasons": [],
     "source_url": "https://energy.ec.europa.eu/news/eu-backs-global-compact-cut-energy-bills-and-emissions-buildings-2026-11-20_en",
-    "checked_at": "2026-12-02T02:21:01.547108+00:00",
+    "checked_at": "2026-12-03T07:12:56.394442+00:00",
     "source_sha256": "f7b4d34042baffe886ec92e9545da698bc111a7828bbe821e3946675a5dfae15",
     "checks": {
       "support": true,
@@ -271,21 +333,20 @@
     },
     "citations": [
       "the European Union has endorsed the Antalya Compact for Energy Efficient Buildings, an initiative to reduce buildings’ energy intensity - energy consumed per m² - by at least 25% by 2035.",
-      "The compact further supports faster electrification of buildings.",
-      "This pledge was discussed at the Intergovernmental Council for Buildings and Climate (ICBC) Ministerial meeting during COP31 in Antalya and endorsed by 24 countries.",
+      "The compact further supports faster electrification of buildings. This pledge was discussed at the Intergovernmental Council for Buildings and Climate (ICBC) Ministerial meeting during COP31 in Antalya and endorsed by 24 countries.",
       "Buildings account for roughly one-third of global energy consumption.",
       "The target is collective, measured against 2020, and not binding on any country.",
+      "Under the recast Energy Performance of Buildings Directive (EU/2024/1275), EU countries prepare national building renovation plans towards a decarbonised and highly efficient building stock by 2050.",
       "Publication date\n- 20 November 2026"
     ],
     "notes": [
       "All five claims are directly supported by verbatim excerpts in the source text.",
-      "The 25% by 2035 target, the 2020 baseline, the collective and non-binding nature, the 24 endorsing countries, the one-third global energy consumption figure, and the COP31/ICBC Antalya context all match the source.",
-      "The source is the original publisher (European Commission, Directorate-General for Energy / Climate Action), dated 20 November 2026, matching the candidate date.",
-      "The compact is described as endorsed/adopted; no operational capacity status is claimed, so capacity_status is inapplicable and passes.",
-      "No legal instrument with entry-into-force dates is claimed; the Energy Performance of Buildings Directive is mentioned only as context, so legal_status_effective_date is inapplicable and passes.",
-      "Chinese translations convey the same meaning and qualifications as the English claims."
+      "The 25% by 2035 target, the 2020 baseline, the collective and non-binding nature, the 24-country endorsement, the one-third global energy consumption figure, and the EU/2024/1275 renovation-plan reference all match the source exactly.",
+      "The source is the original publisher (European Commission, DG Energy/DG Climate Action), dated 20 November 2026, matching the candidate date.",
+      "The compact is described as endorsed (not a legal instrument); the candidate correctly frames it as non-binding, so no legal status/effective-date issue arises.",
+      "Chinese translations convey the same meaning and qualifications as the English, including '至少降低25%', '以2020年为基准', '不具约束力', and '24个国家'."
     ],
-    "candidate_sha256": "5eb35b8781536f8324e70fd8370784e39010c1af534bf001bddca24b1e63e9b4",
+    "candidate_sha256": "4282f464423632705a7148245c991a46566b612c073df79cd8728f041a2e8d79",
     "provenance": {
       "authority": "official",
       "origin": "daily original-source index"
@@ -302,43 +363,11 @@
     ]
   },
   {
-    "id": "EI-9414cab074262bb9",
-    "status": "QUARANTINED",
-    "source_url": "https://energy.ec.europa.eu/news/november-infringements-package-key-decisions-energy-2026-11-19_en",
-    "reasons": [
-      "bilingual numerals differ"
-    ]
-  },
-  {
-    "id": "EI-dd17e8b76d5df487",
-    "status": "QUARANTINED",
-    "source_url": "https://energy.ec.europa.eu/news/co-legislators-agree-targeted-amendment-methane-regulation-ensure-supply-security-amid-energy-crisis-2026-11-19_en",
-    "reasons": [
-      "bilingual numerals differ"
-    ]
-  },
-  {
-    "id": "EI-0316553476cd350a",
-    "status": "QUARANTINED",
-    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2450",
-    "reasons": [
-      "canonical document differs from fetched evidence"
-    ]
-  },
-  {
-    "id": "EI-b71e65618f150209",
+    "id": "EI-d5bcac7029ab4564",
     "status": "REJECTED",
-    "source_url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-poland-discuss-energy-and-housing-priorities-2026-11-18_en",
+    "source_url": "https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system",
     "reasons": [
-      "irrelevant"
-    ]
-  },
-  {
-    "id": "EI-08d34946ed67ba08",
-    "status": "QUARANTINED",
-    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2465",
-    "reasons": [
-      "canonical document differs from fetched evidence"
+      "outside publication window"
     ]
   },
   {
@@ -389,7 +418,7 @@
       "conflicting or unsupported numerical data"
     ],
     "source_url": "https://www.gov.uk/government/news/cop31-outcomes-your-questions-answered",
-    "checked_at": "2026-12-02T02:21:31.348046+00:00",
+    "checked_at": "2026-12-03T07:13:03.985820+00:00",
     "source_sha256": "903789bcfff1ac918591d279921bd87dc5b3b87c10d9afc1cec5548fc6cd167f",
     "checks": {},
     "provenance": {
@@ -422,11 +451,11 @@
     ]
   },
   {
-    "id": "EI-db9e16bd00591172",
-    "status": "QUARANTINED",
-    "source_url": "https://www.gov.uk/government/news/global-clean-electricity-to-cut-bills-and-boost-energy-security",
+    "id": "EI-9c2c71cbe292d46b",
+    "status": "REJECTED",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
@@ -513,14 +542,6 @@
     "id": "EI-0300679559154a9d",
     "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68425",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-3993941242fcf8c5",
-    "status": "REJECTED",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68424",
     "reasons": [
       "outside publication window"
     ]

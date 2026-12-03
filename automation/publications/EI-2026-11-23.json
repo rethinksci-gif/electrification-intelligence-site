@@ -1,0 +1,90 @@
+{
+  "id": "EI-2026-11-23",
+  "compact": true,
+  "items": [
+    {
+      "id": "EI-1e9d1e31ef3f573f",
+      "status": "VERIFIED",
+      "reasons": [],
+      "source_url": "https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka",
+      "checked_at": "2026-12-03T07:12:34.060637+00:00",
+      "source_sha256": "a1d5f68963ac6456449a8de680407f1a83a66867822c7c65cfc5abc886b74546",
+      "checks": {
+        "support": true,
+        "dates": true,
+        "quantities_units_conditions": true,
+        "no_contradictions": true,
+        "authority": true,
+        "capacity_status": true,
+        "legal_status_effective_date": true,
+        "translation_meaning": true
+      },
+      "citations": [
+        "We recognize civil nuclear energy as essential to reliable power generation and long-term energy security, and support advancement of current and next-generation technologies, consistent with national priorities.",
+        "We encourage investment in secure nuclear fuel supplies, workforce development, industrial capacity, and regulatory coordination to enable civil nuclear deployment at scale.",
+        "We recognize the important contribution of firm, dispatchable generation, including coal, natural gas, and nuclear energy, to electricity affordability, grid reliability, and energy security, consistent with national priorities.",
+        "We encourage the development of trusted supply chains for nuclear fuel, critical minerals, grid equipment, and other essential technologies, while welcoming private-sector and civil society engagement through the P-TEC Business Forum.",
+        "We seek to strengthen long-term natural gas and liquified natural gas (LNG) partnerships, expand commercial opportunities, and improve access to diversified supplies across European markets in order to enhance energy security.",
+        "WARSAW, POLAND—U.S. Secretary of Energy Chris Wright and Polish Energy Minister Miłosz Motyka today released the Partnership for Transatlantic Energy Cooperation (P-TEC) 2026 Chair Statement at the conclusion of the seventh P-TEC Ministerial and Business Forum in Warsaw, Poland."
+      ],
+      "notes": [
+        "All five claims are direct paraphrases of bullet points in the P-TEC 2026 Chair Statement quoted in the source text.",
+        "Chinese translations convey the same meaning and qualifications as the English claims.",
+        "Source is the original publisher (U.S. Department of Energy, energy.gov), dated 2026-11-19, matching the candidate date.",
+        "No capacity status (announced/planned/operational) or legal status/effective date claims are present; those checks are inapplicable and pass.",
+        "No quantitative values or units are asserted, so quantities_units_conditions passes."
+      ],
+      "candidate_sha256": "e9112981a47461a010c432947d7bad3d730ea244a2420648fcbfdfbf7a91e777",
+      "provenance": {
+        "authority": "official",
+        "origin": "daily original-source index"
+      },
+      "window": "2026-11-23",
+      "eligible_for_window": true
+    },
+    {
+      "id": "EI-ece583cedb365e54",
+      "status": "VERIFIED",
+      "reasons": [],
+      "source_url": "https://energy.ec.europa.eu/news/eu-backs-global-compact-cut-energy-bills-and-emissions-buildings-2026-11-20_en",
+      "checked_at": "2026-12-03T07:12:56.394442+00:00",
+      "source_sha256": "f7b4d34042baffe886ec92e9545da698bc111a7828bbe821e3946675a5dfae15",
+      "checks": {
+        "support": true,
+        "dates": true,
+        "quantities_units_conditions": true,
+        "no_contradictions": true,
+        "authority": true,
+        "capacity_status": true,
+        "legal_status_effective_date": true,
+        "translation_meaning": true
+      },
+      "citations": [
+        "the European Union has endorsed the Antalya Compact for Energy Efficient Buildings, an initiative to reduce buildings’ energy intensity - energy consumed per m² - by at least 25% by 2035.",
+        "The compact further supports faster electrification of buildings. This pledge was discussed at the Intergovernmental Council for Buildings and Climate (ICBC) Ministerial meeting during COP31 in Antalya and endorsed by 24 countries.",
+        "Buildings account for roughly one-third of global energy consumption.",
+        "The target is collective, measured against 2020, and not binding on any country.",
+        "Under the recast Energy Performance of Buildings Directive (EU/2024/1275), EU countries prepare national building renovation plans towards a decarbonised and highly efficient building stock by 2050.",
+        "Publication date\n- 20 November 2026"
+      ],
+      "notes": [
+        "All five claims are directly supported by verbatim excerpts in the source text.",
+        "The 25% by 2035 target, the 2020 baseline, the collective and non-binding nature, the 24-country endorsement, the one-third global energy consumption figure, and the EU/2024/1275 renovation-plan reference all match the source exactly.",
+        "The source is the original publisher (European Commission, DG Energy/DG Climate Action), dated 20 November 2026, matching the candidate date.",
+        "The compact is described as endorsed (not a legal instrument); the candidate correctly frames it as non-binding, so no legal status/effective-date issue arises.",
+        "Chinese translations convey the same meaning and qualifications as the English, including '至少降低25%', '以2020年为基准', '不具约束力', and '24个国家'."
+      ],
+      "candidate_sha256": "4282f464423632705a7148245c991a46566b612c073df79cd8728f041a2e8d79",
+      "provenance": {
+        "authority": "official",
+        "origin": "daily original-source index"
+      },
+      "window": "2026-11-23",
+      "eligible_for_window": true
+    }
+  ],
+  "files": {
+    "content/en/analyst-editions/auto-2026-11-23/index.md": "7941ef3bfda9d053cc98cd6b25f341ea83e0dff5311163862722b119683a9358",
+    "content/zh/analyst-editions/auto-2026-11-23/index.md": "38fa3deb5776a00235a33d6c67d95e9bfd622aef836d4683a927a81bb19ddee7"
+  }
+}
