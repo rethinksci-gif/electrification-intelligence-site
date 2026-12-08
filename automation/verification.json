@@ -64,19 +64,43 @@
     ]
   },
   {
-    "id": "EI-b488798028850949",
+    "id": "EI-c882cd765b8870e8",
     "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng",
+    "source_url": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
     "reasons": [
       "outside publication window"
     ]
   },
   {
+    "id": "EI-b488798028850949",
+    "status": "QUARANTINED",
+    "reasons": [
+      "semantic evidence checks failed"
+    ],
+    "source_url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng",
+    "checked_at": "2026-12-08T18:18:59.714984+00:00",
+    "source_sha256": "4056d67aa28fe4d606f524daeb224af9d984e549fc5f94c77669f711ed13c9d1",
+    "checks": {
+      "support": true,
+      "dates": true,
+      "quantities_units_conditions": true,
+      "no_contradictions": true,
+      "authority": true,
+      "capacity_status": true,
+      "legal_status_effective_date": true,
+      "translation_meaning": true
+    },
+    "provenance": {
+      "authority": "official",
+      "origin": "daily original-source index"
+    }
+  },
+  {
     "id": "EI-4ecaaba1a74259ac",
-    "status": "REJECTED",
+    "status": "QUARANTINED",
     "source_url": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
     "reasons": [
-      "outside publication window"
+      "bilingual numerals differ"
     ]
   },
   {
@@ -136,14 +160,6 @@
     ]
   },
   {
-    "id": "EI-ebc09e0ce28ab518",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-department-closes-480-million-loan-expand-american-energy-production-and-strengthen",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
     "id": "EI-e25d79b7ee943972",
     "status": "QUARANTINED",
     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
@@ -172,7 +188,7 @@
     "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
     "reasons": [
-      "outside publication window"
+      "irrelevant"
     ]
   },
   {
@@ -196,7 +212,7 @@
     "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/mark-your-calendars-european-sustainable-energy-week-23-25-june-2027-2026-11-26_en",
     "reasons": [
-      "outside publication window"
+      "irrelevant"
     ]
   },
   {
@@ -204,71 +220,119 @@
     "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-ireland-advance-work-energy-and-housing-affordability-2026-11-24_en",
     "reasons": [
-      "outside publication window"
+      "irrelevant"
     ]
   },
   {
     "id": "EI-ece583cedb365e54",
-    "status": "REJECTED",
+    "status": "QUARANTINED",
     "source_url": "https://energy.ec.europa.eu/news/eu-backs-global-compact-cut-energy-bills-and-emissions-buildings-2026-11-20_en",
     "reasons": [
-      "outside publication window"
+      "HTTP 429"
     ]
   },
   {
     "id": "EI-b3b31cf7bdd2cc4f",
-    "status": "REJECTED",
+    "status": "QUARANTINED",
     "source_url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-eus-winter-preparedness-importance-gas-storage-through-winter-2026-11-20_en",
     "reasons": [
-      "outside publication window"
+      "HTTP 429"
     ]
   },
   {
     "id": "EI-fe009c94c16095cb",
-    "status": "REJECTED",
-    "source_url": "https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years",
+    "status": "QUARANTINED",
     "reasons": [
-      "outside publication window"
-    ]
+      "conflicting or unsupported numerical data",
+      "conflicting or unsupported numerical data"
+    ],
+    "source_url": "https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years",
+    "checked_at": "2026-12-08T18:19:28.819321+00:00",
+    "source_sha256": "2323262013c1f45e853585d287e73dc8013d2c09b421e516b5a51550312eaee8",
+    "checks": {},
+    "provenance": {
+      "authority": "official",
+      "origin": "daily original-source index"
+    }
   },
   {
     "id": "EI-702c233772814a40",
-    "status": "REJECTED",
+    "status": "QUARANTINED",
     "source_url": "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed",
     "reasons": [
-      "outside publication window"
+      "bilingual numerals differ"
     ]
   },
   {
     "id": "EI-d5bcac7029ab4564",
-    "status": "REJECTED",
-    "source_url": "https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system",
+    "status": "QUARANTINED",
     "reasons": [
-      "outside publication window"
-    ]
+      "evidence excerpt absent from original"
+    ],
+    "source_url": "https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system",
+    "checked_at": "2026-12-08T18:19:41.545484+00:00",
+    "source_sha256": "1fe345fa6666842eb92311b1aa96f6f8a6582bb5a090865c683aa183e474c9c1",
+    "checks": {},
+    "provenance": {
+      "authority": "official",
+      "origin": "daily original-source index"
+    }
   },
   {
     "id": "EI-b35477b04ef36f41",
-    "status": "REJECTED",
+    "status": "VERIFIED",
+    "reasons": [],
     "source_url": "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
-    "reasons": [
-      "outside publication window"
-    ]
+    "checked_at": "2026-12-08T18:19:44.981788+00:00",
+    "source_sha256": "b0828021291da3a9470532cea6831df8b98a42b8f31891c81f1458f2f2b7ea28",
+    "checks": {
+      "support": true,
+      "dates": true,
+      "quantities_units_conditions": true,
+      "no_contradictions": true,
+      "authority": true,
+      "capacity_status": true,
+      "legal_status_effective_date": true,
+      "translation_meaning": true
+    },
+    "citations": [
+      "The clean energy industry today (30 November) pledged tens of thousands of new work and training placements for British NEETs",
+      "15,400 entry-level vacancies projected across the electricity networks sector by 2035, with companies committing to help young people who are NEET, or at risk of becoming so, access these opportunities. The electricity networks sector is also targeting 6,000 apprenticeship starts over the next decade.",
+      "750 new STEM virtual and direct work experience placements at Drax for 14- to 16-year-olds in 2026-27.",
+      "400 new work experience opportunities at ScottishPower, alongside 600 places through established apprenticeship and industry placement programmes.",
+      "At least 235 new opportunities at Hinkley Point C in 2027 for young people not in education, employment or training (NEET), or at risk of becoming so."
+    ],
+    "notes": [
+      "All five claims are directly supported by the source text: the headline pledge of tens of thousands of placements (30 November), the 15,400 entry-level vacancies by 2035 and 6,000 apprenticeship starts over the next decade, Drax's 750 STEM placements for 14-16 year-olds in 2026-27, ScottishPower's 400 new work experience opportunities plus 600 places, and Hinkley Point C's at least 235 new opportunities in 2027 for NEET/at-risk young people.",
+      "Dates match: source dated 30 November 2026, consistent with candidate date 2026-11-30 and the 'today (30 November)' reference.",
+      "Quantities and units match exactly (15,400; 6,000; 750; 400; 600; 235; age range 14-16; years 2026-27 and 2027).",
+      "Capacity status is correctly framed as pledges/commitments/projections/targets rather than operational outcomes.",
+      "Chinese translations convey the same meaning and qualifications as the English, including 'at least' (至少), 'targets' (目标), and 'projected' (预计).",
+      "No legal/regulatory status claims are made, so legal_status_effective_date is inapplicable and passes.",
+      "Source is the original official publisher (gov.uk)."
+    ],
+    "candidate_sha256": "b98db42f5eae34755726043851f97f81e95d78c623a9c9747cdfc00a5c2575aa",
+    "provenance": {
+      "authority": "official",
+      "origin": "daily original-source index"
+    },
+    "window": "2026-12-07",
+    "eligible_for_window": true
   },
   {
     "id": "EI-adcdd51f72e87ec9",
-    "status": "REJECTED",
+    "status": "QUARANTINED",
     "source_url": "https://www.gov.uk/government/news/100-household-energy-payment-factsheet",
     "reasons": [
-      "outside publication window"
+      "bilingual numerals differ"
     ]
   },
   {
     "id": "EI-82269e5ae7ddeabf",
-    "status": "REJECTED",
+    "status": "QUARANTINED",
     "source_url": "https://www.gov.uk/government/news/20-million-households-to-receive-100-payment",
     "reasons": [
-      "outside publication window"
+      "bilingual numerals differ"
     ]
   },
   {
@@ -276,7 +340,7 @@
     "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/publications/nuclear-regulatory-review-joint-ministerial-letter-to-industry",
     "reasons": [
-      "outside publication window"
+      "irrelevant"
     ]
   },
   {
@@ -284,7 +348,7 @@
     "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/speeches/statement-to-the-31st-session-of-the-conference-of-the-states-parties-of-the-opcw",
     "reasons": [
-      "outside publication window"
+      "irrelevant"
     ]
   },
   {
@@ -304,60 +368,217 @@
     ]
   },
   {
-    "id": "EI-b5b0bde95d64d312",
+    "id": "EI-0249256a52f8ec54",
     "status": "REJECTED",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
     "reasons": [
       "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-2d697484bcb4b38c",
+    "status": "REJECTED",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-b5b0bde95d64d312",
+    "status": "QUARANTINED",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+    "reasons": [
+      "bilingual numerals differ"
     ]
   },
   {
     "id": "EI-9c2c71cbe292d46b",
-    "status": "REJECTED",
+    "status": "QUARANTINED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
     "reasons": [
-      "outside publication window"
+      "bilingual numerals differ"
     ]
   },
   {
     "id": "EI-43d6e77b41617fbe",
-    "status": "REJECTED",
+    "status": "VERIFIED",
+    "reasons": [],
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
-    "reasons": [
-      "outside publication window"
-    ]
+    "checked_at": "2026-12-08T18:20:25.786802+00:00",
+    "source_sha256": "f7987837cbd3b1aaa263aa084470ca98dcc364b10d46cefb9d525d5e18bc76f6",
+    "checks": {
+      "support": true,
+      "dates": true,
+      "quantities_units_conditions": true,
+      "no_contradictions": true,
+      "authority": true,
+      "capacity_status": true,
+      "legal_status_effective_date": true,
+      "translation_meaning": true
+    },
+    "citations": [
+      "Hawaii’s only refinery, Par Hawaii, has an atmospheric crude distillation unit capacity of 93,500 barrels per calendar day, a measure of capacity under normal operating conditions.",
+      "supplying the state with about 60% of Hawaii’s gasoline demand, nearly all of its distillate demand, and about 40% of its jet fuel demand.",
+      "The refinery also produces heavy residual fuels used in electric power generation in the state. More than two-thirds of Hawaii’s utility-scale electricity is generated by petroleum-fired power plants.",
+      "In 2024, the Par Hawaii refinery produced 19,000 barrels per day of jet fuel, more than production of either gasoline or distillate fuel oil. This amount was still only enough to satisfy about 40% of jet fuel consumption in the state.",
+      "Hawaii doesn’t produce any crude oil of its own and instead receives crude oil shipments via tankers, including foreign imports and domestic shipments from Alaska’s North Slope. Tankers arrive near Barbers Point on Oahu where they unload through a single-point mooring about 1.5 miles offshore."
+    ],
+    "notes": [
+      "All five claims are directly supported by the EIA source text.",
+      "Capacity of 93,500 barrels per calendar day is stated as a measure under normal operating conditions, matching the claim's context.",
+      "The 2024 jet fuel figure of 19,000 barrels per day and the ~40% satisfaction of state jet fuel consumption match the source.",
+      "The 60% gasoline, nearly all distillate, and ~40% jet fuel supply shares match the source.",
+      "The single-point mooring ~1.5 miles offshore near Barbers Point on Oahu matches the source.",
+      "Chinese translations convey the same quantities, units, and qualifications as the English claims.",
+      "No legal/regulatory claims are present, so legal_status_effective_date is inapplicable and passes."
+    ],
+    "candidate_sha256": "bee4f61a8da0ac1182eb56e4d415f53ff88f62c6a4dac7c3ffb8868ce351b826",
+    "provenance": {
+      "authority": "official",
+      "origin": "daily original-source index"
+    },
+    "window": "2026-12-07",
+    "eligible_for_window": true
   },
   {
     "id": "EI-522d0fde4023c9aa",
-    "status": "REJECTED",
+    "status": "VERIFIED",
+    "reasons": [],
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
-    "reasons": [
-      "outside publication window"
-    ]
+    "checked_at": "2026-12-08T18:20:32.433982+00:00",
+    "source_sha256": "30d38d5c705ad1580285a27e780fa90a4c982d0efca246f65ef39db4f670c684",
+    "checks": {
+      "support": true,
+      "dates": true,
+      "quantities_units_conditions": true,
+      "no_contradictions": true,
+      "authority": true,
+      "capacity_status": true,
+      "legal_status_effective_date": true,
+      "translation_meaning": true
+    },
+    "citations": [
+      "In 2024, California consumed almost 1 in every 10 gallons of gasoline and more than 1 of every 10 gallons of jet fuel in the United States.",
+      "biomass-based diesel accounted for 68% of California’s distillate consumption in 2024, while petroleum-based distillate made up just 32%.",
+      "In the rest of the country, biomass-based diesel accounted for less than 5% of distillate consumption in 2024.",
+      "As of early 2026, there are currently 11 operating refineries in California, with a combined atmospheric crude distillation capacity of around 1.4 million barrels per calendar day, a measure of capacity under normal operating conditions.",
+      "Since the start of 2025, the closure of two petroleum refineries has reduced California’s conventional refining capacity by about 17%."
+    ],
+    "notes": [
+      "All five claims are directly supported by the EIA source text.",
+      "The 1.4 million barrels per calendar day figure is correctly qualified as atmospheric crude distillation capacity under normal operating conditions.",
+      "The 11 operating refineries and 1.4 million b/cd capacity are correctly framed as 'as of early 2026' and operational.",
+      "The 17% reduction is correctly attributed to the closure of two petroleum refineries since the start of 2025.",
+      "Chinese translations preserve the same quantities, units, percentages, and time frames as the English claims.",
+      "No legal/regulatory status claims are present, so legal_status_effective_date is inapplicable and passes."
+    ],
+    "candidate_sha256": "ac14de2a91906f55902585fb110277bbde16ceb32d8a9da21ca162ca82f325b8",
+    "provenance": {
+      "authority": "official",
+      "origin": "daily original-source index"
+    },
+    "window": "2026-12-07",
+    "eligible_for_window": true
   },
   {
     "id": "EI-741fb6ced11a18eb",
-    "status": "REJECTED",
+    "status": "VERIFIED",
+    "reasons": [],
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-    "reasons": [
-      "outside publication window"
-    ]
+    "checked_at": "2026-12-08T18:20:38.450302+00:00",
+    "source_sha256": "f0f751ca001d5997a106ba868477b5aa5fbd01aac29d49d7710a0a3d72e2373c",
+    "checks": {
+      "support": true,
+      "dates": true,
+      "quantities_units_conditions": true,
+      "no_contradictions": true,
+      "authority": true,
+      "capacity_status": true,
+      "legal_status_effective_date": true,
+      "translation_meaning": true
+    },
+    "citations": [
+      "The world generated 31.8 trillion kilowatthours (kWh) of electricity in 2025, more than double the 15.1 trillion kWh generated in 2000",
+      "Coal was the largest global source of electricity generation from 2000 to 2024, increasing 83% from 5.8 trillion kWh to 10.5 trillion kWh. However, the share of the world’s total generation from coal decreased from its peak of 41% in 2007 to 33% in 2025.",
+      "Generation from renewable energy saw the largest growth between 2000 and 2025, increasing from 2.9 trillion kWh to 10.6 trillion kWh. Renewables made up 19% of the world’s generation mix in 2000 and increased to 34% in 2025, surpassing coal as the largest source of the world’s electricity generation in 2025.",
+      "Together these three countries generated 17.3 trillion kWh in 2025, more electricity than the rest of the world combined.",
+      "Between 2000 and 2025, China’s electricity generation grew at an average annual rate of 9%, increasing from 1.4 trillion kWh in 2000 to 10.7 trillion kWh in 2025. China’s generation in 2025 accounted for more than one-third of the world’s total electricity generation and more than any other country based on our preliminary estimates. More than half of China’s generation in 2025 came from coal and more than one-third from renewables."
+    ],
+    "notes": [
+      "All five claims are directly supported by the EIA source text, including figures, units (trillion kWh), percentages, and years.",
+      "Claim 2 correctly preserves the source's distinction: coal was the largest source from 2000 to 2024, while the 33% share is for 2025.",
+      "Claim 3 correctly states renewables surpassed coal as the largest source in 2025, consistent with the source.",
+      "Claim 4's 17.3 trillion kWh for China, US, and India in 2025 matches the source, as does the 'more than the rest of the world combined' statement.",
+      "Claim 5's 9% average annual growth, 1.4 to 10.7 trillion kWh, more than one-third of world total, more than half from coal, and more than one-third from renewables all match the source.",
+      "Chinese translations convey the same scientific meaning and qualifications as the English claims.",
+      "Source is the original publisher (EIA) and is marked official; no capacity-status or legal-status claims are present, so those checks are inapplicable and pass."
+    ],
+    "candidate_sha256": "295e30797b45c100608d35fc427cbd06d06674e1785e3681d12a6f0e7859158d",
+    "provenance": {
+      "authority": "official",
+      "origin": "daily original-source index"
+    },
+    "window": "2026-12-07",
+    "eligible_for_window": true
   },
   {
     "id": "EI-2fcbb69194fdcc8c",
-    "status": "REJECTED",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68524",
+    "status": "QUARANTINED",
     "reasons": [
-      "outside publication window"
-    ]
+      "conflicting or unsupported numerical data",
+      "bilingual numerical mismatch"
+    ],
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68524",
+    "checked_at": "2026-12-08T18:20:44.841927+00:00",
+    "source_sha256": "66dc3ee6270183c4f2e47840a47781c500a9912d446f2416728f234edd6bff7b",
+    "checks": {},
+    "provenance": {
+      "authority": "official",
+      "origin": "daily original-source index"
+    }
   },
   {
     "id": "EI-41ee440d15205b02",
-    "status": "REJECTED",
+    "status": "VERIFIED",
+    "reasons": [],
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-    "reasons": [
-      "outside publication window"
-    ]
+    "checked_at": "2026-12-08T18:20:49.283740+00:00",
+    "source_sha256": "ecec33c7c6f65ec8362a528e0ad0fbfc9ed0a9aa2a3c919db72c03d10f35375f",
+    "checks": {
+      "support": true,
+      "dates": true,
+      "quantities_units_conditions": true,
+      "no_contradictions": true,
+      "authority": true,
+      "capacity_status": true,
+      "legal_status_effective_date": true,
+      "translation_meaning": true
+    },
+    "citations": [
+      "To compare production and consumption across different resources, we convert to a common energy metric, British thermal units (Btu)",
+      "For energy sources such as hydropower, wind, solar, and geothermal that aren’t combusted to create energy, we apply a constant conversion factor based on the heat content of electricity.",
+      "Because these factors can change based on the specific characteristics of fuels being produced at different points in time, we update our conversion factors each year.",
+      "We publish heat content data for more than 30 petroleum products, 4 types of coal, and natural gas.",
+      "the heat content of anthracite coal is higher than the heat content of lignite"
+    ],
+    "notes": [
+      "All five claims are directly supported by the source text.",
+      "Claim 1: source states conversion to a common energy metric, Btu, to compare production and consumption across resources.",
+      "Claim 2: source states a constant conversion factor based on heat content of electricity for hydropower, wind, solar, and geothermal.",
+      "Claim 3: source states factors can change based on specific characteristics of fuels produced at different points in time and are updated each year.",
+      "Claim 4: source states heat content data are published for more than 30 petroleum products, 4 types of coal, and natural gas.",
+      "Claim 5: source states anthracite coal heat content is higher than lignite.",
+      "Chinese translations convey the same meaning and qualifications as the English claims.",
+      "Source is the original publisher (EIA, official) and the candidate URL matches the source URL.",
+      "No capacity status or legal status claims are present; those checks are inapplicable and pass."
+    ],
+    "candidate_sha256": "25d4acb8124198199d816851ea37c4f64146867e810112de3a799e7889e69834",
+    "provenance": {
+      "authority": "official",
+      "origin": "daily original-source index"
+    },
+    "window": "2026-12-07",
+    "eligible_for_window": true
   },
   {
     "id": "EI-0afa39e13289fccd",
@@ -379,22 +600,6 @@
     "id": "EI-b9b1dbb35bdc6562",
     "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68464",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-2474a6edd8a20e4b",
-    "status": "REJECTED",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-e3f23c3f0faa7979",
-    "status": "REJECTED",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68444",
     "reasons": [
       "outside publication window"
     ]
