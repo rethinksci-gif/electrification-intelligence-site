@@ -60,7 +60,47 @@
     "status": "QUARANTINED",
     "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/",
     "reasons": [
-      "HTTP 403"
+      "canonical document differs from fetched evidence"
+    ]
+  },
+  {
+    "id": "EI-80a9a3796b0c8fd7",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-22ec651fef44fbd2",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/european-electricity-review-2026",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-1849f6f07c145bbc",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/china-energy-transition-review-2026/",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-13dad1e66fd3ca51",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/global-coal-mine-methane-review-2026/",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-433e4a95cceabbd5",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/turkiye-electricity-review-2026/",
+    "reasons": [
+      "outside publication window"
     ]
   },
   {
@@ -144,6 +184,14 @@
     ]
   },
   {
+    "id": "EI-b4ef66d1c1f60ac1",
+    "status": "REJECTED",
+    "source_url": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-436dd6e487e0816c",
     "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en",
@@ -184,6 +232,14 @@
     ]
   },
   {
+    "id": "EI-a1dbcd5a1ee3e692",
+    "status": "QUARANTINED",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2651",
+    "reasons": [
+      "canonical document differs from fetched evidence"
+    ]
+  },
+  {
     "id": "EI-f0b06d895b765534",
     "status": "QUARANTINED",
     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2605",
@@ -203,22 +259,6 @@
     "id": "EI-f06ba2787d03a73e",
     "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/mark-your-calendars-european-sustainable-energy-week-23-25-june-2027-2026-11-26_en",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-5200a85bec6d9262",
-    "status": "REJECTED",
-    "source_url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-ireland-advance-work-energy-and-housing-affordability-2026-11-24_en",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-ece583cedb365e54",
-    "status": "REJECTED",
-    "source_url": "https://energy.ec.europa.eu/news/eu-backs-global-compact-cut-energy-bills-and-emissions-buildings-2026-11-20_en",
     "reasons": [
       "outside publication window"
     ]
