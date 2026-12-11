@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-10T22:36:47.053284+00:00",
+  "checked_at": "2026-12-11T23:25:23.724722+00:00",
   "window": "2026-12-07",
   "status": "skipped",
   "last_publication": "EI-2026-12-07",
-  "last_successful_check": "2026-12-10T22:39:59Z",
+  "last_successful_check": "2026-12-11T23:25:43.353817+00:00",
   "reasons": [
     "edition already published"
   ],
   "windows": {},
   "collection": {
-    "candidates": 55,
+    "candidates": 50,
     "failures": [
       {
         "source": "https://www.iea.org/news",
         "reason": "HTTP 403"
+      },
+      {
+        "source": "https://ember-energy.org/latest-insights/",
+        "reason": "HTTP 403"
       }
     ]
-  },
-  "deployment_status": "confirmed",
-  "confirmed_revision": "02031c6a7d6ac2cd4eacbcfd74d9045485a861fe",
-  "deployment_run_url": "https://github.com/rethinksci-gif/electrification-intelligence-site/actions/runs/48664360714",
-  "last_confirmed_publication": "auto-2026-12-07"
+  }
 }
