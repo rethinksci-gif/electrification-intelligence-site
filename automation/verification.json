@@ -64,6 +64,14 @@
     ]
   },
   {
+    "id": "EI-df3f4e8dc93f079b",
+    "status": "REJECTED",
+    "source_url": "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-64d2dedeae248873",
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
@@ -133,14 +141,6 @@
     "source_url": "https://www.energy.gov/articles/joint-statement-united-states-and-baltic-countries-following-2026-baltic-31-energy",
     "reasons": [
       "unsupported source format; preserve for later extraction"
-    ]
-  },
-  {
-    "id": "EI-08c2f3b512606a6b",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
-    "reasons": [
-      "outside publication window"
     ]
   },
   {
