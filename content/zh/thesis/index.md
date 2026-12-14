@@ -9,12 +9,12 @@ content_type: "page"
 thesis: ["H1", "H2", "H3", "H4", "H5", "H6"]
 status: "published"
 confidence: "qualitative-editorial"
-updated: "2026-10-10"
+updated: "2026-12-14"
 tags: []
 publish: true
 ---
 
-以下为专刊 001 的定性编辑判断，不是正式置信度修订或概率。最近更新：2026-10-07。电力比较主要止于 2024 年，部分采用、储能及价格观测覆盖 2025 年。
+以下为专刊 001 的定性编辑判断，不是正式置信度修订或概率。基线评估日期为 2026-10-07。电力比较主要止于 2024 年，部分采用、储能及价格观测覆盖 2025 年。
 
 <!-- thesis:sections -->
 

@@ -28,9 +28,17 @@ export const PublicationHeader: QuartzComponent = (p) => {
 }
 export const PublicationTitle: QuartzComponent = (p) => {
   const f = p.fileData.frontmatter!
+  const latest = f.translation_key === "thesis-tracker" && p.allFiles
+    .filter(({ frontmatter: m }) => m?.language === f.language && m?.automated && m.status === "published" && m.content_type === "analyst-edition")
+    .sort((a,b) => String(b.frontmatter?.edition).localeCompare(String(a.frontmatter?.edition)))[0]
   return <div id="publication-content" class="publication-title" tabIndex={-1}>
     <p class="eyebrow">{f.content_type === "home" ? (zh(p) ? "能源 · 工业 · 材料" : "ENERGY · INDUSTRY · MATERIALS") : (zh(p) ? "研究情报" : "RESEARCH INTELLIGENCE")}{f.edition ? ` / ${f.edition}` : ""}</p>
     <h1>{f.title}</h1><p class="subtitle">{String(f.subtitle ?? "")}</p>
+    {latest && <p class="edition-meta">
+      <a href={url(p, latest.slug!)}>{zh(p) ? "最新双周专刊" : "Latest biweekly edition"} · EI-{String(latest.frontmatter?.edition)}</a>
+      {" · "}{zh(p) ? "发布于" : "Published"} {String(latest.frontmatter?.date)}
+      <br/>{zh(p) ? "新证据经编辑复核后才会用于调整假设判断。" : "Changes to thesis judgments require editorial review of new evidence."}
+    </p>}
     {f.content_type === "analyst-edition" && <p class="edition-meta"><time dateTime={String(f.date)}>{String(f.date)}</time> · {f.reading_time} {zh(p) ? "分钟阅读" : "min read"} · {f.automated ? (zh(p) ? "原始来源核验" : "Original-source verification") : (zh(p) ? "历史基线分析" : "Historical baseline analysis")}</p>}
   </div>
 }

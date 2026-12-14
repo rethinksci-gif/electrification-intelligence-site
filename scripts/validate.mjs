@@ -81,6 +81,13 @@ if(process.argv[2]==='public') {
    if(!f.endsWith('.html')) continue
    assert(!text.includes('<!-- thesis:'),`Unrendered thesis directive: ${f}`)
    const relative=path.relative(out,f)
+   if (relative.endsWith('/thesis/index.html')) {
+     const lang = relative.split('/')[0]
+     const latest = docs.map(d => d.data)
+       .filter(m => m.language === lang && m.automated && m.status === 'published' && m.content_type === 'analyst-edition')
+       .map(m => m.edition).sort().at(-1)
+     if (latest) assert(text.includes(`/${lang}/analyst-editions/auto-${latest}/"`), `Missing latest edition on ${relative}`)
+   }
    const language=relative.startsWith('zh/')?'zh-Hans':'en'
    assert(text.includes(`<html lang="${language}"`),`Document language missing: ${f}`)
    assert(text.includes('class="language-switch"'),`Language switch missing: ${f}`)

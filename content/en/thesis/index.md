@@ -9,12 +9,12 @@ content_type: "page"
 thesis: ["H1", "H2", "H3", "H4", "H5", "H6"]
 status: "published"
 confidence: "qualitative-editorial"
-updated: "2026-10-10"
+updated: "2026-12-14"
 tags: []
 publish: true
 ---
 
-These are Edition 001’s qualitative editorial judgments, not formal confidence revisions or probabilities. Last updated: 2026-10-07. Power comparisons principally end in 2024; selected adoption, storage and price observations cover 2025.
+These are Edition 001’s qualitative editorial judgments, not formal confidence revisions or probabilities. The baseline assessment dates to 2026-10-07. Power comparisons principally end in 2024; selected adoption, storage and price observations cover 2025.
 
 <!-- thesis:sections -->
 
