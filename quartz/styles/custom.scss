@@ -57,3 +57,43 @@ article a.feature-card, .edition-card { display: block; border: 1px solid var(--
 .footer-credit { display: block; color: var(--gray); margin-top: 16px; }
 @media (max-width: 700px) { .page { padding: 0 20px; } body { font-size: 16px; } nav { gap: 10px 18px; } nav a { font-size: 12px; } .publication-header { margin-bottom: 32px; } .signal-grid, .thesis-grid { grid-template-columns: 1fr; } .subtitle { font-size: 18px; } article a.feature-card, .edition-card { padding: 20px; } h1 { letter-spacing: -.8px; } }
 @media print { nav, .language-switch, .skip-link { display: none; } .page { max-width: none; } article a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 11px; word-break: break-all; } }
+
+/* Research directory */
+a.rs-directory {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  box-sizing: border-box;
+  width: min(1100px, 90%);
+  margin: 40px auto 16px;
+  padding: 18px 20px;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  border-inline-start: 3px solid currentColor;
+  color: inherit;
+  font: 500 14px/1.5 system-ui, sans-serif;
+  text-decoration: none;
+}
+a.rs-directory strong { font-size: 17px; letter-spacing: -.03em; }
+a.rs-directory:hover > span, a.rs-directory:focus-visible > span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+a.rs-directory:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media print { a.rs-directory { display: none; } }
+
+.page-header header.publication-header { display: block; width: 100%; margin-top: 0; }
+.publication-header nav a { display: flex; align-items: center; min-height: 38px; }
+.publication-header nav { padding: 4px 0; gap: 4px 18px; }
+@media (max-width: 700px) {
+  .publication-header .masthead { padding: 12px 0; }
+  .publication-header .wordmark { font-size: 15px; gap: 8px; }
+  .publication-header .monogram { padding: 9px; font-size: 20px; }
+  .publication-header nav { display: grid; grid-template-columns: 0.78fr 0.84fr 1.24fr 1.14fr; gap: 2px; }
+  .publication-header nav a { justify-content: center; text-align: center; font-size: 13px; line-height: 1.2; overflow-wrap: anywhere; }
+  .publication-header nav a[aria-current] { background: var(--surface); }
+}
+@media (max-width: 359px) {
+  .publication-header nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
