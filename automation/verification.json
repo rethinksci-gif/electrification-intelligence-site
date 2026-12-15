@@ -224,6 +224,14 @@
     ]
   },
   {
+    "id": "EI-f2bcc22aefeb29db",
+    "status": "REJECTED",
+    "source_url": "https://www.gov.uk/government/news/thousands-to-receive-confirmation-of-150-warm-home-discount",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-fe009c94c16095cb",
     "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years",
@@ -291,14 +299,6 @@
     "id": "EI-33081b9b5eac6da8",
     "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/news/cop31-outcomes-your-questions-answered",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-5faad7ca7b82045e",
-    "status": "REJECTED",
-    "source_url": "https://www.gov.uk/government/news/uk-government-position-on-cop31-outcome",
     "reasons": [
       "outside publication window"
     ]
