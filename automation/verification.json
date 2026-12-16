@@ -60,7 +60,7 @@
     "status": "QUARANTINED",
     "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/",
     "reasons": [
-      "HTTP 403"
+      "HTTP 520"
     ]
   },
   {
@@ -144,6 +144,30 @@
     ]
   },
   {
+    "id": "EI-16a2e73c6bbc0b3c",
+    "status": "REJECTED",
+    "source_url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-666a522e58a36442",
+    "status": "REJECTED",
+    "source_url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-7e8f4213d207cd1a",
+    "status": "REJECTED",
+    "source_url": "https://energy.ec.europa.eu/news/focus-save-energy-and-money-eu-tyres-label-2026-12-16_en",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-6366281a7ce06a1b",
     "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/launch-consultation-list-candidate-pcis-and-pmis-2026-12-15_en",
@@ -200,27 +224,19 @@
     ]
   },
   {
-    "id": "EI-eb71c5053ff85d05",
+    "id": "EI-aaffa3b012816dfc",
     "status": "REJECTED",
-    "source_url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
+    "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
     "reasons": [
       "outside publication window"
     ]
   },
   {
-    "id": "EI-a1dbcd5a1ee3e692",
-    "status": "QUARANTINED",
-    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2651",
+    "id": "EI-24479e7eb3bb0fec",
+    "status": "REJECTED",
+    "source_url": "https://www.gov.uk/government/publications/oil-and-gas-opred-communications-2026",
     "reasons": [
-      "canonical document differs from fetched evidence"
-    ]
-  },
-  {
-    "id": "EI-f0b06d895b765534",
-    "status": "QUARANTINED",
-    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2605",
-    "reasons": [
-      "canonical document differs from fetched evidence"
+      "outside publication window"
     ]
   },
   {
@@ -283,22 +299,6 @@
     "id": "EI-82269e5ae7ddeabf",
     "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/news/20-million-households-to-receive-100-payment",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-7e5a47935227db00",
-    "status": "REJECTED",
-    "source_url": "https://www.gov.uk/government/publications/nuclear-regulatory-review-joint-ministerial-letter-to-industry",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-a3cde5a937a96c5f",
-    "status": "REJECTED",
-    "source_url": "https://www.gov.uk/government/speeches/statement-to-the-31st-session-of-the-conference-of-the-states-parties-of-the-opcw",
     "reasons": [
       "outside publication window"
     ]
