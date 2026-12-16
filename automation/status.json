@@ -3,7 +3,7 @@
   "window": "2026-12-07",
   "status": "skipped",
   "last_publication": "EI-2026-12-07",
-  "last_successful_check": "2026-12-16T17:12:21.786678+00:00",
+  "last_successful_check": "2026-12-16T17:15:09Z",
   "reasons": [
     "edition already published"
   ],
@@ -20,5 +20,9 @@
         "reason": "HTTP 520"
       }
     ]
-  }
+  },
+  "deployment_status": "confirmed",
+  "confirmed_revision": "480fa1f62abe0a9d5c434f115af2671cd5f9c469",
+  "deployment_run_url": "https://github.com/rethinksci-gif/electrification-intelligence-site/actions/runs/49856282130",
+  "last_confirmed_publication": "auto-2026-12-07"
 }
