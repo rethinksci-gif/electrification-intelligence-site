@@ -60,7 +60,15 @@
     "status": "QUARANTINED",
     "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/",
     "reasons": [
-      "HTTP 520"
+      "HTTP 403"
+    ]
+  },
+  {
+    "id": "EI-3c28636c1e790d42",
+    "status": "REJECTED",
+    "source_url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+    "reasons": [
+      "outside publication window"
     ]
   },
   {
@@ -136,25 +144,25 @@
     ]
   },
   {
-    "id": "EI-be61252dfc86403b",
+    "id": "EI-96a55813733e8697",
     "status": "QUARANTINED",
-    "source_url": "https://www.energy.gov/articles/joint-declaration-ministers-energy-visegrad-group-countries-and-secretary-energy-united",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
     "reasons": [
-      "unsupported source format; preserve for later extraction"
-    ]
-  },
-  {
-    "id": "EI-16a2e73c6bbc0b3c",
-    "status": "REJECTED",
-    "source_url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en",
-    "reasons": [
-      "outside publication window"
+      "canonical document differs from fetched evidence"
     ]
   },
   {
     "id": "EI-666a522e58a36442",
     "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-16a2e73c6bbc0b3c",
+    "status": "REJECTED",
+    "source_url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en",
     "reasons": [
       "outside publication window"
     ]
@@ -211,14 +219,6 @@
     "id": "EI-db4214f3788bb8f1",
     "status": "QUARANTINED",
     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
-    "reasons": [
-      "canonical document differs from fetched evidence"
-    ]
-  },
-  {
-    "id": "EI-3f431233a81c3013",
-    "status": "QUARANTINED",
-    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2596",
     "reasons": [
       "canonical document differs from fetched evidence"
     ]

@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-16T17:11:56.832733+00:00",
+  "checked_at": "2026-12-17T12:58:47.890376+00:00",
   "window": "2026-12-07",
   "status": "skipped",
   "last_publication": "EI-2026-12-07",
-  "last_successful_check": "2026-12-16T17:15:09Z",
+  "last_successful_check": "2026-12-17T12:59:13.414852+00:00",
   "reasons": [
     "edition already published"
   ],
@@ -17,12 +17,8 @@
       },
       {
         "source": "https://ember-energy.org/latest-insights/",
-        "reason": "HTTP 520"
+        "reason": "HTTP 403"
       }
     ]
-  },
-  "deployment_status": "confirmed",
-  "confirmed_revision": "480fa1f62abe0a9d5c434f115af2671cd5f9c469",
-  "deployment_run_url": "https://github.com/rethinksci-gif/electrification-intelligence-site/actions/runs/49856282130",
-  "last_confirmed_publication": "auto-2026-12-07"
+  }
 }
