@@ -64,6 +64,22 @@
     ]
   },
   {
+    "id": "EI-efb2266cedda7460",
+    "status": "REJECTED",
+    "source_url": "https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-4afa495f4c10b117",
+    "status": "REJECTED",
+    "source_url": "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-3c28636c1e790d42",
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
@@ -128,27 +144,19 @@
     ]
   },
   {
-    "id": "EI-74cd5c4077a32804",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-secretary-keeps-critical-generation-available-mid-atlantic-0",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-1e9d1e31ef3f573f",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
     "id": "EI-96a55813733e8697",
     "status": "QUARANTINED",
     "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
     "reasons": [
       "canonical document differs from fetched evidence"
+    ]
+  },
+  {
+    "id": "EI-36baac7dfcfee38b",
+    "status": "REJECTED",
+    "source_url": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
+    "reasons": [
+      "outside publication window"
     ]
   },
   {
@@ -216,17 +224,9 @@
     ]
   },
   {
-    "id": "EI-db4214f3788bb8f1",
-    "status": "QUARANTINED",
-    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
-    "reasons": [
-      "canonical document differs from fetched evidence"
-    ]
-  },
-  {
-    "id": "EI-aaffa3b012816dfc",
+    "id": "EI-4c49d81051a69651",
     "status": "REJECTED",
-    "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
+    "source_url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset",
     "reasons": [
       "outside publication window"
     ]
@@ -235,6 +235,14 @@
     "id": "EI-24479e7eb3bb0fec",
     "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/publications/oil-and-gas-opred-communications-2026",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-aaffa3b012816dfc",
+    "status": "REJECTED",
+    "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
     "reasons": [
       "outside publication window"
     ]
@@ -296,9 +304,9 @@
     ]
   },
   {
-    "id": "EI-82269e5ae7ddeabf",
+    "id": "EI-abe57cef2fc379aa",
     "status": "REJECTED",
-    "source_url": "https://www.gov.uk/government/news/20-million-households-to-receive-100-payment",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
     "reasons": [
       "outside publication window"
     ]
@@ -387,14 +395,6 @@
     "id": "EI-0afa39e13289fccd",
     "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68485",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-a4c390e9c48b4825",
-    "status": "REJECTED",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
     "reasons": [
       "outside publication window"
     ]
