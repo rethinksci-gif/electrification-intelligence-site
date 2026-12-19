@@ -60,7 +60,47 @@
     "status": "QUARANTINED",
     "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/",
     "reasons": [
-      "HTTP 403"
+      "canonical document differs from fetched evidence"
+    ]
+  },
+  {
+    "id": "EI-80a9a3796b0c8fd7",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-22ec651fef44fbd2",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/european-electricity-review-2026",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-1849f6f07c145bbc",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/china-energy-transition-review-2026/",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-13dad1e66fd3ca51",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/global-coal-mine-methane-review-2026/",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-433e4a95cceabbd5",
+    "status": "REJECTED",
+    "source_url": "https://ember-energy.org/latest-insights/turkiye-electricity-review-2026/",
+    "reasons": [
+      "outside publication window"
     ]
   },
   {
@@ -224,6 +264,14 @@
     ]
   },
   {
+    "id": "EI-231fe776538077b6",
+    "status": "REJECTED",
+    "source_url": "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-4c49d81051a69651",
     "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset",
@@ -296,9 +344,9 @@
     ]
   },
   {
-    "id": "EI-adcdd51f72e87ec9",
+    "id": "EI-4de82571376093e0",
     "status": "REJECTED",
-    "source_url": "https://www.gov.uk/government/news/100-household-energy-payment-factsheet",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
     "reasons": [
       "outside publication window"
     ]
@@ -387,14 +435,6 @@
     "id": "EI-41ee440d15205b02",
     "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-0afa39e13289fccd",
-    "status": "REJECTED",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68485",
     "reasons": [
       "outside publication window"
     ]
