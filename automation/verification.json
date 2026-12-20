@@ -60,45 +60,29 @@
     "status": "QUARANTINED",
     "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/",
     "reasons": [
-      "canonical document differs from fetched evidence"
+      "HTTP 403"
     ]
   },
   {
-    "id": "EI-80a9a3796b0c8fd7",
+    "id": "EI-083b5a1f12126c88",
     "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026",
+    "source_url": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
     "reasons": [
       "outside publication window"
     ]
   },
   {
-    "id": "EI-22ec651fef44fbd2",
+    "id": "EI-5b9ef1c28a1b0c7d",
     "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/european-electricity-review-2026",
+    "source_url": "https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate",
     "reasons": [
       "outside publication window"
     ]
   },
   {
-    "id": "EI-1849f6f07c145bbc",
+    "id": "EI-5fe85f6919388e0c",
     "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/china-energy-transition-review-2026/",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-13dad1e66fd3ca51",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/global-coal-mine-methane-review-2026/",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-433e4a95cceabbd5",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/turkiye-electricity-review-2026/",
+    "source_url": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
     "reasons": [
       "outside publication window"
     ]
@@ -155,30 +139,6 @@
     "id": "EI-fcde08fd4c75bb41",
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-announces-3-billion-loan-strengthen-grid-reliability-and-energy-security",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-c882cd765b8870e8",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-b488798028850949",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-4ecaaba1a74259ac",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
     "reasons": [
       "outside publication window"
     ]
