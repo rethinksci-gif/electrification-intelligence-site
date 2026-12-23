@@ -73,123 +73,66 @@
   },
   {
     "id": "EI-083b5a1f12126c88",
-    "status": "VERIFIED",
-    "reasons": [],
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
-    "checked_at": "2026-12-22T13:57:13.698174+00:00",
-    "source_sha256": "07ecb7a826a6a6272dfc5f484c1cefa7d0ee6ef06b997a75146dc2e6aa6b3a24",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    },
-    "citations": [
-      "December 19, 2026\nWASHINGTON—U.S. Secretary of Energy Chris Wright issued an emergency order to address critical grid reliability issues in the Midwest.",
-      "The order directs Northern States Power-Minnesota (NSP) and the Midcontinent Independent System Operator, Inc. (MISO) to ensure Unit 1 at the coal-fired Sherburne County Generating Station (Sherco) in Sherburne County, Minnesota, remains available to operate.",
-      "For the duration of the order, MISO is directed to employ economic dispatch to meet electricity demand and minimize costs for American families and businesses.",
-      "Sherco Unit 1 was originally slated to shut down in 2026.",
-      "Sherco’s two coal-fired generating units have a combined nameplate capacity of 1,703 megawatts (MW).",
-      "The order is in effect from December 31, 2026, through March 31, 2027."
-    ],
-    "notes": [
-      "All five claims are directly supported by the supplied energy.gov text, and the Chinese translations convey the same meaning and qualifications as the English.",
-      "The source states the emergency order is in effect from December 31, 2026, through March 31, 2027; the candidate does not misstate this effective period.",
-      "The 1,703 MW figure is correctly described as the combined nameplate capacity of Sherco's two coal-fired units, not of Unit 1 alone.",
-      "The source is the original publisher (U.S. Department of Energy), and the article date matches the candidate date of 2026-12-19."
-    ],
-    "candidate_sha256": "03d40c750e29c8258020eb9dbbc097214eaaea1078e1eeb3025fc8cf4db38045",
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    },
-    "window": "2026-12-21",
-    "eligible_for_window": true
+    "reasons": [
+      "outside publication window"
+    ]
   },
   {
     "id": "EI-5b9ef1c28a1b0c7d",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-5fe85f6919388e0c",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/trump-administration-keeps-indiana-coal-electric-generating-units-operating-support-grid",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-efb2266cedda7460",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-awards-70-million-rebuild-americas-critical-minerals-workforce",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-4afa495f4c10b117",
-    "status": "QUARANTINED",
-    "reasons": [
-      "conflicting or unsupported numerical data",
-      "conflicting or unsupported numerical data"
-    ],
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
-    "checked_at": "2026-12-22T13:57:38.152617+00:00",
-    "source_sha256": "637fc18889083d2daa1c65526b02029907c858b29ee16a3f56a656b5534bf9cb",
-    "checks": {},
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    }
+    "reasons": [
+      "outside publication window"
+    ]
   },
   {
     "id": "EI-3c28636c1e790d42",
-    "status": "QUARANTINED",
-    "reasons": [
-      "unsupported value/unit combination",
-      "conflicting or unsupported numerical data",
-      "unsupported value/unit combination",
-      "conflicting or unsupported numerical data"
-    ],
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
-    "checked_at": "2026-12-22T13:57:42.973932+00:00",
-    "source_sha256": "eab9d3c0334b60e184e947d7aeceb32acc187b8f6d28321148a19011faeba9b8",
-    "checks": {},
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    }
+    "reasons": [
+      "outside publication window"
+    ]
   },
   {
     "id": "EI-bb4e92e28f5bb862",
-    "status": "QUARANTINED",
-    "reasons": [
-      "conflicting or unsupported numerical data",
-      "conflicting or unsupported numerical data"
-    ],
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
-    "checked_at": "2026-12-22T13:57:47.312958+00:00",
-    "source_sha256": "565ea168b2c431e75fd6b143f20eb869d125343b80866b9921025516fee540e3",
-    "checks": {},
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    }
+    "reasons": [
+      "outside publication window"
+    ]
   },
   {
     "id": "EI-df3f4e8dc93f079b",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
@@ -197,7 +140,15 @@
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
     "reasons": [
-      "irrelevant"
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-b74ecf930fd36946",
+    "status": "REJECTED",
+    "source_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261223-3",
+    "reasons": [
+      "outside publication window"
     ]
   },
   {
@@ -226,67 +177,35 @@
   },
   {
     "id": "EI-36baac7dfcfee38b",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
     "reasons": [
-      "HTTP 429"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-666a522e58a36442",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-16a2e73c6bbc0b3c",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-7e8f4213d207cd1a",
-    "status": "VERIFIED",
-    "reasons": [],
+    "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/focus-save-energy-and-money-eu-tyres-label-2026-12-16_en",
-    "checked_at": "2026-12-22T13:58:18.898378+00:00",
-    "source_sha256": "a8b90aa5efb5e97dd7502e756443f108ff634fdf85c847cc9c215d417d3ae833",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    },
-    "citations": [
-      "all tyres purchased in the EU must come with an EU energy label",
-      "Rolling resistance is the energy a tyre wastes as heat while it rolls.",
-      "On the tyres label, the rolling resistance is indicated by a class from A (best) to E.",
-      "According to a study by the vehicle engineering and testing service company IDIADA, prepared for the European Commission, switching from D-class to A-class tyres means that\n- a car uses about 6% less fuel – some 55 litres a year for an average driver\n- an electric car goes over 25 km further on a 400 km charge\n- a truck uses about 5% less diesel – some 70 litres, worth over €100, every time its 1 400-litre tank is filled",
-      "In the EU, before you buy a new tyre for your car, van, lorry, or bus, the seller must provide you with the EU energy label.",
-      "Publication date\n- 16 December 2026\n- Author\n- Directorate-General for Energy"
-    ],
-    "notes": [
-      "All five claims are directly supported by the European Commission Directorate-General for Energy page dated 16 December 2026.",
-      "The 6% fuel saving, 55 litres/year, >25 km on a 400 km charge, 5% diesel saving, ~70 litres, >€100 and 1 400-litre tank figures all match the source exactly, including the 'about'/'over' qualifiers.",
-      "The Chinese translations preserve the same quantities, units, conditions and hedging as the English claims.",
-      "The source is the original publisher (European Commission, energy.ec.europa.eu), so authority passes.",
-      "Capacity status and legal status/effective date checks are inapplicable to this consumer-information article and are therefore true."
-    ],
-    "candidate_sha256": "eba3bd875c9befb9790999a3e2c95db696be504e2fdd77be8133ee98b9733e52",
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    },
-    "window": "2026-12-21",
-    "eligible_for_window": true
+    "reasons": [
+      "outside publication window"
+    ]
   },
   {
     "id": "EI-c8acdbd3d8bd005e",
@@ -301,72 +220,32 @@
     "status": "REJECTED",
     "source_url": "https://energy.ec.europa.eu/news/launch-consultation-list-candidate-pcis-and-pmis-2026-12-15_en",
     "reasons": [
-      "irrelevant"
+      "outside publication window"
     ]
   },
   {
-    "id": "EI-66acf294f3853298",
-    "status": "QUARANTINED",
-    "source_url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en",
+    "id": "EI-5f7214a225e4dc37",
+    "status": "REJECTED",
+    "source_url": "https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain",
     "reasons": [
-      "HTTP 429"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-231fe776538077b6",
-    "status": "VERIFIED",
-    "reasons": [],
+    "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills",
-    "checked_at": "2026-12-22T13:58:27.873736+00:00",
-    "source_sha256": "72601db95a4f00cef587ccdaba40d8c0eb40b464fd059e31a72b92c0fabde53f",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    },
-    "citations": [
-      "At its centre will be a new mixed model of ownership, with public ownership and greater national and community-led public control, working alongside private companies to bring down bills for good through cheap, clean, homegrown power.",
-      "Bring public ownership back into Britain’s electricity grid - establishing Great British Grid’s ambition to become an owner of network infrastructure, working alongside private companies to deliver the grid Britain needs and put billpayers first.",
-      "exploring new rules to stop gas power stations from charging excessive prices, moving more existing renewable generators onto fixed-price contracts to reduce exposure to volatile gas prices, and reforming renewable auctions so new projects are built where the grid can support them.",
-      "fast-tracking grid connections for strategically important projects from next year, allowing private companies to build their own connections from 2027 and resetting the overcrowded connections queue to prioritise the projects Britain needs.",
-      "The government’s connections reforms have reduced the queue from over 700GW to under 400GW.",
-      "The reset only applies to the next round of connection offers for projects beyond 2030. Earlier-phase offers remain unaffected, including where connection dates have slipped beyond 2030."
-    ],
-    "notes": [
-      "All five claims are directly supported by the supplied GOV.UK text, including the mixed ownership model, Great British Grid's ambition to become a network infrastructure owner, the exploration of new rules on gas power station pricing, fixed-price contracts and renewable auctions, the fast-tracking/2027 private connections/reset measures, and the 700GW-to-under-400GW queue reduction with the reset limited to the next round of offers for projects beyond 2030.",
-      "The source is the original publisher (GOV.UK, official), dated 18 December 2026, matching the candidate date.",
-      "The Chinese translations convey the same meaning and qualifications as the English claims, including 'ambition' for Great British Grid and 'explore' for the new rules.",
-      "No legal status or entry-into-force claim is made, so the legal_status_effective_date check is inapplicable and passes.",
-      "No capacity figures are claimed, so capacity_status is inapplicable and passes."
-    ],
-    "candidate_sha256": "dda0f27cecf75b40c5e2303bb37b4e9990d9910b4c6449dc5a467d860f69f4b8",
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    },
-    "window": "2026-12-21",
-    "eligible_for_window": true
+    "reasons": [
+      "outside publication window"
+    ]
   },
   {
     "id": "EI-4c49d81051a69651",
-    "status": "QUARANTINED",
-    "reasons": [
-      "conflicting or unsupported numerical data",
-      "conflicting or unsupported numerical data"
-    ],
+    "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset",
-    "checked_at": "2026-12-22T13:58:34.182172+00:00",
-    "source_sha256": "8707f85cdbf04306e5850665bbd09102d092ac0a9ab962132499650131771742",
-    "checks": {},
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    }
+    "reasons": [
+      "outside publication window"
+    ]
   },
   {
     "id": "EI-24479e7eb3bb0fec",
@@ -378,34 +257,26 @@
   },
   {
     "id": "EI-aaffa3b012816dfc",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-c37cd0d55addec4d",
-    "status": "QUARANTINED",
-    "reasons": [
-      "conflicting or unsupported numerical data",
-      "conflicting or unsupported numerical data"
-    ],
+    "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/news/government-sets-out-new-clear-vision-for-uks-hydrogen-industry",
-    "checked_at": "2026-12-22T13:58:51.976207+00:00",
-    "source_sha256": "42c9fff1c2f35d63709b8dad316a42796acc04cb7206d1de361bf4f930c322f0",
-    "checks": {},
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    }
+    "reasons": [
+      "outside publication window"
+    ]
   },
   {
     "id": "EI-f2bcc22aefeb29db",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.gov.uk/government/news/thousands-to-receive-confirmation-of-150-warm-home-discount",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
@@ -433,14 +304,6 @@
     ]
   },
   {
-    "id": "EI-b35477b04ef36f41",
-    "status": "REJECTED",
-    "source_url": "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
     "id": "EI-ef9fd81b1d48ade0",
     "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
@@ -450,18 +313,18 @@
   },
   {
     "id": "EI-4de82571376093e0",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-abe57cef2fc379aa",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
@@ -469,54 +332,23 @@
     "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
     "reasons": [
-      "irrelevant"
+      "outside publication window"
     ]
   },
   {
     "id": "EI-0249256a52f8ec54",
-    "status": "VERIFIED",
-    "reasons": [],
+    "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-    "checked_at": "2026-12-22T13:59:21.437541+00:00",
-    "source_sha256": "7711b5a60d1b790a41502a530eb61f9e2b4038b5d3dfd298ffeba4a42f77a826",
-    "checks": {
-      "support": true,
-      "dates": true,
-      "quantities_units_conditions": true,
-      "no_contradictions": true,
-      "authority": true,
-      "capacity_status": true,
-      "legal_status_effective_date": true,
-      "translation_meaning": true
-    },
-    "citations": [
-      "It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
-      "More than half of the gasoline consumed in Arizona comes from refineries in PADD 3, including Texas and New Mexico. We estimate the remaining volume is primarily sourced from other PADD 5 refineries in Southern California.",
-      "in 2024, we estimate Arizona had the highest gasoline consumption per capita of any state in PADD 5.",
-      "Most shipments of refined products enter the state via two major pipelines: the Kinder Morgan West Line and the Kinder Morgan East Line, both part of the Santa Fe Pacific Pipeline system.",
-      "New pipeline projects, including the Western Gateway project, have been proposed that could bring refined products from the Midwest and Gulf Coast to Arizona and alleviate refined product supply risks following refinery closures in California. As part of the project, pipeline reversals along the Kinder Morgan West Line would allow shipments to continue to Kinder Morgan’s Colton, California, terminal, reversing the current flow from California to Arizona."
-    ],
-    "notes": [
-      "All five claims are directly supported by the EIA source text; the quoted excerpts match the source verbatim.",
-      "The 2024 per-capita gasoline consumption claim is explicitly framed as an EIA estimate, and the candidate preserves that qualification in both languages.",
-      "The Western Gateway project is correctly described as proposed, not operational; the reversal of the Kinder Morgan West Line is correctly presented as part of the proposed project.",
-      "The source is the original publisher (EIA, official), and the candidate date matches the source date of 2026-12-08.",
-      "Chinese and English convey the same meaning and qualifications, including 'estimate' (估计) and 'proposed' (拟议中的)."
-    ],
-    "candidate_sha256": "914cb321f164cc990ad53247691cebbcd6f57d0f12be9df04f0e6f7190323117",
-    "provenance": {
-      "authority": "official",
-      "origin": "daily original-source index"
-    },
-    "window": "2026-12-21",
-    "eligible_for_window": true
+    "reasons": [
+      "outside publication window"
+    ]
   },
   {
     "id": "EI-2d697484bcb4b38c",
-    "status": "QUARANTINED",
+    "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
     "reasons": [
-      "bilingual numerals differ"
+      "outside publication window"
     ]
   },
   {
