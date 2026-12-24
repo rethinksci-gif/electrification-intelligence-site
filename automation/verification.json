@@ -64,6 +64,14 @@
     ]
   },
   {
+    "id": "EI-12478a88d92028e2",
+    "status": "REJECTED",
+    "source_url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-f7e34ffb834d1072",
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
@@ -131,14 +139,6 @@
     "id": "EI-df3f4e8dc93f079b",
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-64d2dedeae248873",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
     "reasons": [
       "outside publication window"
     ]
