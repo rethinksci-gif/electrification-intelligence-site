@@ -60,47 +60,7 @@
     "status": "QUARANTINED",
     "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/",
     "reasons": [
-      "canonical document differs from fetched evidence"
-    ]
-  },
-  {
-    "id": "EI-80a9a3796b0c8fd7",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-22ec651fef44fbd2",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/european-electricity-review-2026",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-1849f6f07c145bbc",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/china-energy-transition-review-2026/",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-13dad1e66fd3ca51",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/global-coal-mine-methane-review-2026/",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-433e4a95cceabbd5",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/turkiye-electricity-review-2026/",
-    "reasons": [
-      "outside publication window"
+      "HTTP 403"
     ]
   },
   {
