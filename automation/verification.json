@@ -60,45 +60,13 @@
     "status": "QUARANTINED",
     "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/",
     "reasons": [
-      "canonical document differs from fetched evidence"
+      "HTTP 403"
     ]
   },
   {
-    "id": "EI-80a9a3796b0c8fd7",
+    "id": "EI-f7570cd4a14b61a0",
     "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/global-electricity-review-2026",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-22ec651fef44fbd2",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/european-electricity-review-2026",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-1849f6f07c145bbc",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/china-energy-transition-review-2026/",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-13dad1e66fd3ca51",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/global-coal-mine-methane-review-2026/",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-433e4a95cceabbd5",
-    "status": "REJECTED",
-    "source_url": "https://ember-energy.org/latest-insights/turkiye-electricity-review-2026/",
+    "source_url": "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
     "reasons": [
       "outside publication window"
     ]
@@ -171,14 +139,6 @@
     "id": "EI-bb4e92e28f5bb862",
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-df3f4e8dc93f079b",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online",
     "reasons": [
       "outside publication window"
     ]
@@ -344,6 +304,14 @@
     ]
   },
   {
+    "id": "EI-375275beb3611e02",
+    "status": "REJECTED",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-db6e17340b34ef24",
     "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
@@ -427,14 +395,6 @@
     "id": "EI-522d0fde4023c9aa",
     "status": "REJECTED",
     "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-741fb6ced11a18eb",
-    "status": "REJECTED",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
     "reasons": [
       "outside publication window"
     ]
