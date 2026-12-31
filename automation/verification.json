@@ -64,6 +64,22 @@
     ]
   },
   {
+    "id": "EI-92bd731d6e187abb",
+    "status": "REJECTED",
+    "source_url": "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
+    "id": "EI-db2c3dc261aadf1f",
+    "status": "REJECTED",
+    "source_url": "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
+    "reasons": [
+      "outside publication window"
+    ]
+  },
+  {
     "id": "EI-f7570cd4a14b61a0",
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam",
@@ -123,22 +139,6 @@
     "id": "EI-4afa495f4c10b117",
     "status": "REJECTED",
     "source_url": "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-3c28636c1e790d42",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
-    "reasons": [
-      "outside publication window"
-    ]
-  },
-  {
-    "id": "EI-bb4e92e28f5bb862",
-    "status": "REJECTED",
-    "source_url": "https://www.energy.gov/articles/energy-department-keeps-tennessee-coal-plant-online-prevent-blackouts",
     "reasons": [
       "outside publication window"
     ]
